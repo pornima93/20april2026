@@ -2,7 +2,7 @@ package TestPackage;
 
 import org.testng.annotations.Test;
 
-public class Gitclass {
+public class GitTest {
 	
 	@Test
 	public  void gitTest() {
