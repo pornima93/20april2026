@@ -7,6 +7,6 @@ public class GitTest {
 	@Test
 	public  void gitTest() {
 
-		System.out.println("hello");
+		System.out.println("hello pornima");
 }
 }
